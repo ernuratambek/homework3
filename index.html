@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Форма заявки</title>
+</head>
+<body>
+  
+
+    <header>
+        <h1>Оставить заявку</h1>
+        <p>Заполните форму, и мы рассмотрим вашу заявку.</p>
+    </header>
+
+    <main>
+        <form action="#" method="post">
+
+            <div>
+                <label for="name">Ваше имя:</label>
+                <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    placeholder="Например, Neo"
+                    minlength="2"
+                    maxlength="50"
+                    autocomplete="name"
+                    required
+                >
+            </div>
+
+            <div>
+                <label for="email">Электронная почта:</label>
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="example@mail.com"
+                    maxlength="100"
+                    autocomplete="email"
+                    required
+                >
+            </div>
+
+            <div>
+                <label for="direction">Выберите направление:</label>
+                <select id="direction" name="direction" required>
+                    <option value="" selected disabled>Выберите направление</option>
+                    <option value="frontend">Frontend-разработка</option>
+                    <option value="backend">Backend-разработка</option>
+                    <option value="design">Веб-дизайн</option>
+                    <option value="other">Другое</option>
+                </select>
+            </div>
+
+            <div>
+                <label for="message">Ваше сообщение:</label>
+                <textarea
+                    id="message"
+                    name="message"
+                    placeholder="Напишите ваше сообщение..."
+                    minlength="10"
+                    maxlength="500"
+                    rows="5"
+                    required
+                ></textarea>
+            </div>
+
+            <button type="submit">Отправить заявку</button>
+
+        </form>
+    </main>
+    
+</body>
+</html>
